@@ -2,7 +2,7 @@
 
 ### What's new?
 
-- **Improved Performance:** The addon has undergone significant refactoring to reduce CPU and memory usage. This allows the addon run on more frames per second, increasing activity and visibility of your enemies.
+- **Improved Performance:** The addon has undergone significant refactoring to reduce CPU and memory usage. This allows the addon run on more frames per second, increasing addon activity and visibility of your enemies.
   
 - **New Features:** Introduces new features to enhance battleground awareness and improve overall usability. This includes a battleground resurrection timer, and map-wide enemy state tracking for health, diminishing returns, auras, and more.
 
